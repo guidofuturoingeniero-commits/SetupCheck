@@ -1,17 +1,24 @@
 # language: es
-@US42 @EP06
-Característica: Identificar el componente que genera el riesgo
-  Como Mateo (entusiasta del hardware)
-  Quiero ver qué componente genera el cuello de botella o el riesgo térmico y cuántos reportes lo respaldan
-  Para decidir qué pieza cambiar antes de comprar
+@EP06 @US-42
+Característica: US-42 Identificar el componente que genera el riesgo
+  Como Mateo (entusiasta del hardware), quiero ver qué componente genera el cuello de botella o el riesgo térmico y cuántos reportes de la comunidad lo respaldan, para decidir qué pieza cambiar antes de comprar.
 
-  Escenario: Resaltar el componente causante
+  Escenario: El reporte muestra un riesgo medio o alto
     Dado que el reporte muestra un riesgo medio o alto
-    Cuando el usuario revisa la lista de piezas
-    Entonces el componente causante aparece resaltado con una etiqueta de advertencia
-    Y al seleccionar "Ver detalle" ve su porcentaje de aporte al riesgo y el motivo
+    Entonces el componente causante aparece resaltado en la lista de piezas con una etiqueta de advertencia.
 
-  Escenario: Sin reportes equivalentes
-    Dado que no existen reportes de configuraciones equivalentes
-    Cuando el usuario abre el detalle del componente
-    Entonces ve el aviso "Aún no hay reportes de esta configuración" y la invitación a aportar el primero
+  Escenario: Selecciono "Ver detalle" en un componente
+    Dado que selecciono "Ver detalle" en un componente
+    Entonces veo su porcentaje de aporte al riesgo y el motivo, por ejemplo "Fuente de poder insuficiente para la tarjeta gráfica".
+
+  Escenario: Existen reportes de configuraciones equivalentes
+    Dado que existen reportes de configuraciones equivalentes
+    Entonces el detalle muestra la cantidad de reportes y el rango de temperaturas registrado por la comunidad.
+
+  Escenario: No existen reportes equivalentes
+    Dado que no existen reportes equivalentes
+    Entonces veo el aviso "Aún no hay reportes de esta configuración" y la invitación a aportar el primero.
+
+  Escenario: Toco "Ver reportes de la comunidad"
+    Dado que toco "Ver reportes de la comunidad"
+    Entonces paso al repositorio de benchmarks filtrado por ese componente.

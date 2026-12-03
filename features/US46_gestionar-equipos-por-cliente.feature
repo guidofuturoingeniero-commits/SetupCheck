@@ -1,22 +1,28 @@
 # language: es
-@US46 @EP06
-Característica: Gestionar los reportes de varios equipos
-  Como Carlos (técnico de soporte independiente)
-  Quiero guardar y organizar los reportes de varios equipos por cliente
-  Para consultarlos rápidamente cuando haya un reclamo de garantía
+@EP06 @US-46
+Característica: US-46 Gestionar los reportes de varios equipos
+  Como Carlos (técnico de soporte independiente), quiero guardar y organizar los reportes de varios equipos por cliente, para consultarlos rápidamente cuando haya un reclamo de garantía.
 
-  Escenario: Agregar y buscar equipos
-    Dado que el usuario tiene plan premium
-    Cuando entra a "Mis equipos" y presiona "Agregar equipo"
-    Entonces puede asignar un cliente y una nota y asociar un reporte existente
-    Y puede buscar por cliente o filtrar por nivel de riesgo para ver solo los equipos que coinciden
+  Escenario: Tengo plan premium
+    Dado que tengo plan premium
+    Entonces en "Mis equipos" veo la lista de equipos guardados con cliente, fecha y nivel de riesgo en formato semáforo.
 
-  Escenario: Sin equipos guardados
-    Dado que el usuario no tiene equipos guardados
-    Cuando entra a "Mis equipos"
-    Entonces ve un estado vacío con la invitación "Guarda tu primer equipo"
+  Escenario: Presiono "Agregar equipo"
+    Dado que presiono "Agregar equipo"
+    Entonces puedo asignar un cliente y una nota, y asociar un reporte existente.
 
-  Escenario: Acceso con plan gratuito
-    Dado que el usuario tiene plan gratuito
-    Cuando entra a "Mis equipos"
-    Entonces ve un aviso de función premium con el botón "Ver planes"
+  Escenario: Busco por cliente o filtro por nivel de riesgo
+    Dado que busco por cliente o filtro por nivel de riesgo
+    Entonces la lista muestra solo los equipos que coinciden.
+
+  Escenario: Abro un equipo
+    Dado que abro un equipo
+    Entonces veo su reporte y su historial de simulaciones, con acceso directo a exportarlo.
+
+  Escenario: No tengo equipos guardados
+    Dado que no tengo equipos guardados
+    Entonces veo un estado vacío con la invitación "Guarda tu primer equipo".
+
+  Escenario: Tengo plan gratuito
+    Dado que tengo plan gratuito
+    Entonces al entrar a "Mis equipos" veo un aviso de función premium con el botón "Ver planes".

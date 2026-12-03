@@ -1,16 +1,14 @@
 # language: es
-@US36 @EP05
-Característica: Publicación y validación del reporte térmico
-  Como Javier (creador de contenido)
-  Quiero enviar mi reporte térmico al repositorio
-  Para que otros usuarios validen la estabilidad de configuraciones idénticas a la mía
+@EP05 @US-36
+Característica: US-36 Publicación y validación del reporte térmico
+  Como Javier (Creador de contenido) quiero enviar mi reporte térmico al repositorio para que otros usuarios validen la estabilidad de configuraciones idénticas a la mía.
 
   Escenario: Publicación exitosa del reporte
     Dado que el usuario ha completado todos los datos del formulario
-    Cuando presiona "Publicar Reporte"
-    Entonces el sistema guarda la información y muestra el mensaje "Reporte enviado con éxito"
+    Cuando presiona el botón "Publicar Reporte"
+    Entonces el sistema guardará la información y mostrará el mensaje "Reporte enviado con éxito".
 
   Escenario: Verificación del estado en el historial
     Dado que el usuario publicó un nuevo reporte térmico exitosamente
     Cuando navega al apartado "Mis Reportes"
-    Entonces visualiza su nuevo reporte en la parte superior de la lista con la etiqueta "Pendiente de validación"
+    Entonces visualizará su nuevo reporte en la lista superior con la etiqueta "Pendiente de validación".

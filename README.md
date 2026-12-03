@@ -2,23 +2,24 @@
 
 Landing page de **SetupCheck**, una plataforma web para validar configuraciones de PC antes de comprar: estima temperatura, detecta cuellos de botella y ofrece reportes reales de la comunidad.
 
-> Proyecto del curso — avance de implementación de la Landing Page (solo HTML, CSS y JavaScript, sin frameworks CSS).
+> Proyecto del curso 1ASI0385 IHC y Tecnologías Móviles (UPC): Landing Page en HTML, CSS y JavaScript, sin frameworks CSS.
+
+**Sitio publicado (GitHub Pages):** https://guidofuturoingeniero-commits.github.io/SetupCheck/public/index.html
 
 ## Autores
 
 | Nombre | Rol |
 |--------|-----|
-| _Nombre Apellido_ | _Rol_ |
-| _Nombre Apellido_ | _Rol_ |
-| _Nombre Apellido_ | _Rol_ |
-
-> Completar con los integrantes del equipo.
+| Chipana Huarancca, Emanuel Wilfredo | Team Leader |
+| Watanabe Corro, Kiyoshi Sebastian | Integrante |
+| Acuña Huillca, Aaron Anibal | Integrante |
+| Montalván Neira, Guido Stefano | Integrante |
+| Salvador Sandoval, Steffano Rainiero Leoncio | Integrante |
 
 ## Segmentos objetivo
 
-- **Entusiastas / gamers** que arman o actualizan su PC y quieren validar el combo antes de comprar.
-- **Técnicos y ensambladores** que necesitan referencias reales de temperatura y rendimiento.
-- **Creadores de contenido** que requieren estabilidad térmica en cargas largas.
+- **Entusiastas de hardware** que arman o actualizan su PC y quieren validar compatibilidad, rendimiento y temperatura antes de comprar.
+- **Técnicos de soporte informático** independientes o de talleres, que ensamblan, reparan y recomiendan equipos a clientes y necesitan referencias reales para justificar sus recomendaciones.
 
 ## Principales características
 
@@ -36,6 +37,7 @@ Landing page de **SetupCheck**, una plataforma web para validar configuraciones 
 ```
 .
 ├── README.md
+├── index.html                 # redirige a public/index.html (entrada de GitHub Pages)
 └── public/
     ├── index.html
     ├── favicon.ico

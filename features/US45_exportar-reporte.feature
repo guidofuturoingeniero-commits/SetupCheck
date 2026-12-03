@@ -1,22 +1,24 @@
 # language: es
-@US45 @EP06
-Característica: Exportar el reporte en PDF o imagen
-  Como Carlos (técnico de soporte independiente)
-  Quiero exportar el reporte en PDF o imagen y compartirlo por WhatsApp
-  Para adjuntarlo a mis proformas y respaldar mi recomendación ante el cliente
+@EP06 @US-45
+Característica: US-45 Exportar el reporte en PDF o imagen
+  Como Carlos (técnico de soporte independiente), quiero exportar el reporte en PDF o imagen y compartirlo por WhatsApp, para adjuntarlo a mis proformas y respaldar mi recomendación ante el cliente.
 
-  Escenario: Exportación con plan premium
-    Dado que el usuario tiene plan premium y está en un reporte
-    Cuando presiona "Exportar" y elige PDF o imagen
-    Entonces ve una vista previa antes de confirmar
-    Y al confirmar el archivo se genera con el nombre del equipo y la fecha, con las opciones "Compartir por WhatsApp" y "Guardar en el dispositivo"
+  Escenario: Tengo plan premium y estoy en un reporte
+    Dado que tengo plan premium y estoy en un reporte
+    Entonces veo el botón "Exportar" en la barra de acciones.
 
-  Escenario: Exportación con plan gratuito
-    Dado que el usuario tiene plan gratuito
-    Cuando presiona "Exportar"
-    Entonces ve un aviso de función premium con el botón "Ver planes"
+  Escenario: Presiono "Exportar"
+    Dado que presiono "Exportar"
+    Entonces elijo entre PDF e imagen y veo una vista previa antes de confirmar.
 
-  Escenario: Falla en la exportación
+  Escenario: Confirmo la exportación
+    Dado que confirmo la exportación
+    Entonces el archivo se genera con el nombre del equipo y la fecha, y aparecen las opciones "Compartir por WhatsApp" y "Guardar en el dispositivo".
+
+  Escenario: Tengo plan gratuito
+    Dado que tengo plan gratuito
+    Entonces al presionar "Exportar" veo un aviso de función premium con el botón "Ver planes".
+
+  Escenario: La exportación falla
     Dado que la exportación falla
-    Cuando el sistema no puede generar el archivo
-    Entonces ve un mensaje claro con el botón "Reintentar" y el reporte sigue disponible en pantalla
+    Entonces veo un mensaje claro con el botón "Reintentar" y el reporte sigue disponible en pantalla.

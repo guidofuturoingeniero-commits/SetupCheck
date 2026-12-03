@@ -1,17 +1,20 @@
 # language: es
-@US14 @EP02
-Característica: Entender el riesgo térmico de un vistazo
-  Como Luna (estudiante de arquitectura con nivel básico)
-  Quiero ver el riesgo térmico en un indicador visual con una explicación sencilla
-  Para entender si una configuración es segura sin lidiar con jerga técnica
+@EP02 @US-14
+Característica: US-14 Entender el riesgo térmico de un vistazo
+  Como Luna (estudiante de arquitectura con nivel básico), quiero ver el riesgo térmico en un indicador visual con una explicación sencilla, para entender si una configuración es segura sin lidiar con jerga técnica.
 
-  Escenario: Indicador de riesgo en un reporte
-    Dado que estoy viendo un reporte
-    Cuando se muestra el nivel de riesgo
-    Entonces veo Bajo, Medio o Alto con color y etiqueta de texto
-    Y se indica el componente causante con una explicación de máximo 2 líneas
+  Escenario: Cada reporte muestra un nivel de riesgo (Bajo
+    Dado que el usuario utiliza la funcionalidad «Entender el riesgo térmico de un vistazo»
+    Entonces cada reporte muestra un nivel de riesgo (Bajo, Medio o Alto) con color y etiqueta de texto, para que no dependa solo del color.
 
-  Escenario: Riesgo alto con recomendación
-    Dado que el nivel de riesgo es Alto
-    Cuando reviso el indicador
-    Entonces se muestra una recomendación de ajuste
+  Escenario: Se indica el componente causante (ej. "Refrigeración insuficiente
+    Dado que el usuario utiliza la funcionalidad «Entender el riesgo térmico de un vistazo»
+    Entonces se indica el componente causante (ej. "Refrigeración insuficiente para el CPU") con una explicación de máximo 2 líneas.
+
+  Escenario: El riesgo es Alto
+    Dado que el riesgo es Alto
+    Entonces se muestra una recomendación de ajuste.
+
+  Escenario: Los colores del indicador cumplen contraste mínimo AA (WCAG 2.2)
+    Dado que el usuario utiliza la funcionalidad «Entender el riesgo térmico de un vistazo»
+    Entonces los colores del indicador cumplen contraste mínimo AA (WCAG 2.2).

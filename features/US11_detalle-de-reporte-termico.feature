@@ -1,18 +1,21 @@
 # language: es
-@US11 @EP02
-Característica: Ver el detalle de un reporte térmico
-  Como Mateo (entusiasta de hardware)
-  Quiero abrir el detalle de un reporte para ver temperaturas, FPS, uso de CPU/GPU, voltaje y condiciones ambientales
-  Para confiar en datos de uso real y no solo en la ficha del fabricante
+@EP02 @US-11
+Característica: US-11 Ver el detalle de un reporte térmico
+  Como Mateo (entusiasta de hardware), quiero abrir el detalle de un reporte para ver temperaturas, FPS, uso de CPU/GPU, voltaje y condiciones ambientales, para confiar en datos de uso real y no solo en la ficha del fabricante.
 
-  Escenario: Consultar el detalle del reporte
-    Dado que estoy en la lista de reportes
-    Cuando selecciono un reporte
-    Entonces veo la configuración completa (CPU, GPU, RAM, fuente, refrigeración y gabinete)
-    Y veo temperatura en reposo y en carga, FPS promedio, uso de CPU/GPU, voltaje, herramienta de monitoreo y fecha
-    Y veo la temperatura y humedad promedio del distrito de quien reportó
+  Escenario: Selecciono un reporte
+    Dado que selecciono un reporte
+    Entonces veo la configuración completa (CPU, GPU, RAM, fuente, refrigeración, gabinete).
 
-  Escenario: Reportar una inconsistencia
-    Dado que detecto una inconsistencia en el reporte
+  Escenario: El detalle muestra temperatura en reposo y en carga
+    Dado que el usuario utiliza la funcionalidad «Ver el detalle de un reporte térmico»
+    Entonces el detalle muestra temperatura en reposo y en carga, FPS promedio, uso de CPU/GPU, voltaje, herramienta de monitoreo utilizada y fecha del reporte.
+
+  Escenario: El detalle muestra la temperatura y humedad promedio del distrito de
+    Dado que el usuario utiliza la funcionalidad «Ver el detalle de un reporte térmico»
+    Entonces el detalle muestra la temperatura y humedad promedio del distrito de quien reportó.
+
+  Escenario: Detecto una inconsistencia
+    Dado que detecto una inconsistencia
     Cuando uso "Reportar inconsistencia" y elijo un motivo
-    Entonces el reporte se registra y veo una confirmación
+    Entonces se registra y veo una confirmación.
